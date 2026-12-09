@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DigitalRoot
 
-## Getting Started
+Sitio oficial de DigitalRoot, una organización tecnológica que desarrolla software y comparte conocimiento desde Cacahual, López de Micay, Cauca.
 
-First, run the development server:
+## Desarrollo local
 
-```bash
+Requiere Node.js 22 y npm. El catálogo incluido permite levantar el sitio sin credenciales.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre `http://localhost:3000`. Copia `.env.example` como `.env.local` cuando necesites probar tus propios datos o un canal de contacto.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Validaciones
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```sh
+npm run content:check
+npm run lint
+npm run typecheck
+npm run build
+npx playwright install chromium
+npm test
+npm run test:runtime
+```
 
-## Learn More
+Playwright levanta el build en el puerto 3100 y guarda capturas en `qa-artifacts/capturas`. Para usar Chrome instalado, asigna su ejecutable a `PLAYWRIGHT_CHROME_PATH`. Para usar WebKit, instala ese navegador con Playwright y ejecuta `DIGITALROOT_BROWSER=webkit npm test`. La prueba de publicación inicia dos servidores locales, simula la API de GitHub y verifica altas y ocultaciones sobre el mismo build.
 
-To learn more about Next.js, take a look at the following resources:
+`npm run perf -- http://127.0.0.1:3100` ejecuta Lighthouse contra un servidor local que esté abierto. Guarda tres mediciones móviles por ruta en `qa-artifacts/lighthouse` y muestra sus medianas. Usa `CHROME_PATH` si Lighthouse necesita la ruta al navegador.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Guías
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Arquitectura, edición de proyectos y Netlify](docs/ARQUITECTURA.md)
+- [Identidad visual y sistema de diseño](docs/IDENTIDAD.md)
+- [Fuentes, recursos y datos pendientes](docs/FUENTES.md)
+- [Informe técnico y resultados de las pruebas](docs/INFORME.md)
+- [Rediseño, animaciones y comparación con la versión anterior](docs/REDISENO.md)

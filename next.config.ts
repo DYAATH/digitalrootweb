@@ -1,19 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  experimental: {
-    agentFeedback: true,
-  },
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  experimental: { agentFeedback: true },
+  htmlLimitedBots: /.*/,
+  outputFileTracingIncludes: {
+    "/": ["./content/projects/*.json"],
+    "/proyectos/**": ["./content/projects/*.json"],
+    "/sitemap.xml": ["./content/projects/*.json"],
   },
 };
 

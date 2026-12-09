@@ -1,0 +1,33 @@
+{
+  "id": "conectaya",
+  "slug": "conectaya",
+  "name": "ConectaYa",
+  "category": "producto",
+  "discipline": "Tecnología social y comunicación comunitaria",
+  "status": "Disponible en Android",
+  "summary": "La red social comunitaria de López de Micay para compartir noticias, avisos e información local.",
+  "description": "ConectaYa nació en la vereda Cacahual. Es una aplicación para que cualquier persona pueda compartir lo que ocurre en su comunidad y enterarse a tiempo de lo que pasa cerca.",
+  "problem": "La información local puede estar dispersa. ConectaYa abre un espacio para compartir noticias, avisos y acontecimientos de López de Micay en una comunidad digital.",
+  "purpose": "Facilitar la participación ciudadana en la comunicación cotidiana del municipio.",
+  "theme": "blue",
+  "color": "#4FACFE",
+  "logo": { "src": "/projects/conectaya/logo.webp", "alt": "Isotipo oficial de ConectaYa", "width": 512, "height": 512 },
+  "media": [
+    { "src": "/projects/conectaya/noticias.webp", "compact": "/projects/conectaya/noticias-320.webp", "compactWidth": 320, "alt": "Pantalla de noticias comunitarias en ConectaYa", "caption": "Publicaciones de noticias", "width": 428, "height": 954 },
+    { "src": "/projects/conectaya/perfil.webp", "compact": "/projects/conectaya/perfil-340.webp", "compactWidth": 340, "alt": "Perfil oficial de ConectaYa y sus publicaciones recientes", "caption": "Perfil y publicaciones", "width": 573, "height": 1280 }
+  ],
+  "technology": ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL", "SQLite"],
+  "current": ["Publicaciones comunitarias", "Noticias y avisos ciudadanos", "Información local", "Interacción con publicaciones de la comunidad"],
+  "future": ["Marketplace y directorio de negocios y servicios", "Chat municipal, chat privado y comunidades por localidad", "Empleo, oportunidades y agenda municipal", "Encuestas y sistema ampliado de alertas"],
+  "links": [
+    { "label": "Descargar para Android", "url": "https://play.google.com/store/apps/details?id=com.conectaya.app", "kind": "download" },
+    { "label": "Sitio oficial", "url": "https://conectaya-online.netlify.app/", "kind": "website" },
+    { "label": "Soporte de ConectaYa", "url": "https://conectaya-online.netlify.app/soporte", "kind": "support" }
+  ],
+  "platformNote": "Próximamente en iOS",
+  "mediaNote": "Capturas publicadas por ConectaYa. La navegación de la aplicación puede variar según la versión.",
+  "seo": { "title": "ConectaYa", "description": "Conoce ConectaYa, la red social comunitaria de López de Micay, Cauca. Comparte y consulta noticias, avisos e información local en Android.", "image": "/projects/conectaya/compartir.png" },
+  "order": 10,
+  "featured": true,
+  "visibility": "public"
+}

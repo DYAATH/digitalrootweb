@@ -1,0 +1,21 @@
+{
+  "id": "notitrack",
+  "slug": "notitrack",
+  "name": "NotiTrack",
+  "category": "experimental",
+  "discipline": "Productividad y herramientas digitales",
+  "status": "Experimental en desarrollo",
+  "summary": "Una exploración para consultar y organizar el historial de notificaciones del propio dispositivo Android.",
+  "description": "NotiTrack explora cómo conservar y consultar la información que llega en las notificaciones del teléfono. La investigación combina módulos nativos de Android con un enfoque multiplataforma.",
+  "problem": "Cuando una notificación desaparece, volver a encontrar la información que contenía puede resultar difícil.",
+  "purpose": "Explorar un historial local y transparente que la persona pueda consultar con su autorización y bajo su control.",
+  "theme": "neutral",
+  "logo": { "src": "/projects/notitrack/logo.webp", "alt": "Identidad gráfica de NotiTrack", "width": 512, "height": 512 },
+  "technology": ["React Native", "Expo", "Kotlin", "Módulos nativos de Android", "SQLite"],
+  "current": ["Experimentación con el registro de notificaciones autorizadas", "Consulta del historial y almacenamiento local como alcance de trabajo"],
+  "future": ["Organización y búsqueda dentro del historial"],
+  "seo": { "title": "NotiTrack", "description": "NotiTrack es un proyecto experimental de DigitalRoot sobre el historial local de notificaciones autorizadas en dispositivos Android.", "image": "/projects/notitrack/compartir.png" },
+  "order": 30,
+  "featured": true,
+  "visibility": "public"
+}

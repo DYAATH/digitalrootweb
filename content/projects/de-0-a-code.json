@@ -1,0 +1,20 @@
+{
+  "id": "de-0-a-code",
+  "slug": "de-0-a-code",
+  "name": "De 0 a Code",
+  "category": "educacion",
+  "discipline": "Educación e inclusión tecnológica",
+  "status": "Iniciativa educativa",
+  "summary": "Formación práctica para aprender tecnología desde cero y convertir lo aprendido en proyectos.",
+  "description": "De 0 a Code acompaña a niños, adolescentes y personas que quieren iniciarse en la tecnología. Su metodología es progresiva y práctica, con ejercicios que conectan lo que se aprende con la creación de proyectos.",
+  "problem": "Empezar a usar un computador y sus herramientas puede ser difícil sin acceso a formación desde los fundamentos.",
+  "purpose": "Reducir la brecha digital para que más personas puedan usar herramientas digitales con autonomía y crear con tecnología.",
+  "theme": "education",
+  "logo": { "src": "/projects/de-0-a-code/logo.webp", "alt": "Logotipo oficial de De 0 a Code", "width": 620, "height": 599 },
+  "learningPath": ["Computación básica", "Herramientas digitales", "Pensamiento lógico", "Programación", "Creación de proyectos"],
+  "current": ["Uso básico de computadores, Internet y gestión de archivos", "Herramientas digitales, Microsoft Word y PowerPoint", "Pensamiento lógico y fundamentos de programación", "Ejercicios prácticos y desarrollo de proyectos"],
+  "seo": { "title": "De 0 a Code", "description": "De 0 a Code es la iniciativa educativa de DigitalRoot para aprender computación, herramientas digitales y programación desde los fundamentos.", "image": "/projects/de-0-a-code/compartir.png" },
+  "order": 20,
+  "featured": true,
+  "visibility": "public"
+}
