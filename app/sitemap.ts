@@ -9,6 +9,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = productionOrigin();
   if (!origin) return [];
   const projects = await getProjects();
-  return [...navigation.map(({ href }) => href), ...projects.map(({ slug }) => `/proyectos/${slug}`)]
-    .map((path) => ({ url: new URL(path, origin).href }));
+  return [
+    ...navigation.map(({ href }) => ({ url: new URL(href, origin).href })),
+    ...projects.map(({ slug, seo }) => ({
+      url: new URL(`/proyectos/${slug}`, origin).href,
+      ...(seo.lastModified ? { lastModified: seo.lastModified } : {}),
+    })),
+  ];
 }

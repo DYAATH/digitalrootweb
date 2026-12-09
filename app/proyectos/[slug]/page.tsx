@@ -36,8 +36,10 @@ export default async function ProjectPage({ params }: Props) {
         ],
       },
       ...(slug === "conectaya" && download ? [{
-        "@type": "SoftwareApplication", name: project.name, description: project.summary,
+        "@type": "MobileApplication", name: project.name, description: project.summary,
         operatingSystem: "Android", applicationCategory: "SocialNetworkingApplication", url: pageUrl, downloadUrl: download.url,
+        ...(project.seo.image ? { image: new URL(project.seo.image, origin).href } : {}),
+        ...(project.links.find(({ kind }) => kind === "website") ? { sameAs: project.links.filter(({ kind }) => kind === "website").map(({ url }) => url) } : {}),
       }] : []),
     ],
   };

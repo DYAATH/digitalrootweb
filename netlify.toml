@@ -4,3 +4,12 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+[context.production.environment]
+  SITE_URL = "https://digitalrot.netlify.app"
+
+[context.deploy-preview.environment]
+  SITE_URL = ""
+
+[context.branch-deploy.environment]
+  SITE_URL = ""

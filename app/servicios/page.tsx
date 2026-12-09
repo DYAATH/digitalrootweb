@@ -2,7 +2,7 @@ import { Collaboration, Footer, Intro } from "@/components/site-layout";
 import { services } from "@/content/site";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata("Servicios", "Capacidades de DigitalRoot en software móvil, web, soluciones digitales, educación e innovación.", "/servicios");
+export const metadata = pageMetadata("Desarrollo de aplicaciones y soluciones digitales", "Capacidades de DigitalRoot en software móvil, web, soluciones digitales, educación e innovación.", "/servicios", "/brand/digitalroot/compartir-servicios.png");
 
 export default function ServicesPage() {
   return (

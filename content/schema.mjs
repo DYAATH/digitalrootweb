@@ -47,7 +47,7 @@ export const projectSchema = z.object({
   })).default([]),
   platformNote: text.optional(),
   mediaNote: text.optional(),
-  seo: z.object({ title: text, description: text, image: z.string().regex(assetPath).optional() }),
+  seo: z.object({ title: text, description: text, image: z.string().regex(assetPath).optional(), lastModified: z.iso.date().optional() }),
   order: z.number().int().nonnegative(),
   featured: z.boolean(),
   visibility: z.enum(["public", "hidden"]),

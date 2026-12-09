@@ -13,7 +13,7 @@
   "logo": { "src": "/projects/de-0-a-code/logo.webp", "alt": "Logotipo oficial de De 0 a Code", "width": 620, "height": 599 },
   "learningPath": ["Computación básica", "Herramientas digitales", "Pensamiento lógico", "Programación", "Creación de proyectos"],
   "current": ["Uso básico de computadores, Internet y gestión de archivos", "Herramientas digitales, Microsoft Word y PowerPoint", "Pensamiento lógico y fundamentos de programación", "Ejercicios prácticos y desarrollo de proyectos"],
-  "seo": { "title": "De 0 a Code", "description": "De 0 a Code es la iniciativa educativa de DigitalRoot para aprender computación, herramientas digitales y programación desde los fundamentos.", "image": "/projects/de-0-a-code/compartir.png" },
+  "seo": { "title": "De 0 a Code: educación tecnológica desde cero", "description": "De 0 a Code es la iniciativa educativa de DigitalRoot para aprender computación, herramientas digitales y programación desde los fundamentos.", "image": "/projects/de-0-a-code/compartir.png" },
   "order": 20,
   "featured": true,
   "visibility": "public"

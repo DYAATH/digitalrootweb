@@ -2,7 +2,7 @@ import { Collaboration, Footer, Intro, RootLine } from "@/components/site-layout
 import { principles, site } from "@/content/site";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata("Nosotros", "Conoce el origen de DigitalRoot en Cacahual, su misión, visión, principios y fundador.", "/nosotros");
+export const metadata = pageMetadata("Sobre DigitalRoot y su origen en el Cauca", "Conoce el origen de DigitalRoot en Cacahual, su misión, visión, principios y fundador.", "/nosotros", "/brand/digitalroot/compartir-nosotros.png");
 
 export default function AboutPage() {
   return (

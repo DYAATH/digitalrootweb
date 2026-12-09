@@ -2,7 +2,7 @@ import { Action, Footer, Intro, RootLine, TextLink } from "@/components/site-lay
 import { site } from "@/content/site";
 import { officialEmail, pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata("Contacto", "Conoce las opciones de colaboración con DigitalRoot en software, educación tecnológica e innovación.", "/contacto");
+export const metadata = pageMetadata("Contacto y colaboraciones", "Conoce las opciones de colaboración con DigitalRoot en software, educación tecnológica e innovación.", "/contacto", "/brand/digitalroot/compartir-contacto.png");
 
 export default function ContactPage() {
   const email = officialEmail();

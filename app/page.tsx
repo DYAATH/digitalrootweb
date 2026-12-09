@@ -8,7 +8,7 @@ import { principles, site } from "@/content/site";
 import { getProjects, type Project } from "@/lib/catalog";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = pageMetadata(site.name, site.description, "/");
+export const metadata: Metadata = pageMetadata("Software e innovación tecnológica desde el Cauca", site.description, "/");
 
 export default async function HomePage() {
   await connection();

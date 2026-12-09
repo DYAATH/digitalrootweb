@@ -26,7 +26,7 @@
   ],
   "platformNote": "Próximamente en iOS",
   "mediaNote": "Capturas publicadas por ConectaYa. La navegación de la aplicación puede variar según la versión.",
-  "seo": { "title": "ConectaYa", "description": "Conoce ConectaYa, la red social comunitaria de López de Micay, Cauca. Comparte y consulta noticias, avisos e información local en Android.", "image": "/projects/conectaya/compartir.png" },
+  "seo": { "title": "ConectaYa: comunicación comunitaria en López de Micay", "description": "Conoce ConectaYa, la red social comunitaria de López de Micay, Cauca. Comparte y consulta noticias, avisos e información local en Android.", "image": "/projects/conectaya/compartir.png" },
   "order": 10,
   "featured": true,
   "visibility": "public"

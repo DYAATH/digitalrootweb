@@ -14,7 +14,7 @@
   "technology": ["React Native", "Expo", "Kotlin", "Módulos nativos de Android", "SQLite"],
   "current": ["Experimentación con el registro de notificaciones autorizadas", "Consulta del historial y almacenamiento local como alcance de trabajo"],
   "future": ["Organización y búsqueda dentro del historial"],
-  "seo": { "title": "NotiTrack", "description": "NotiTrack es un proyecto experimental de DigitalRoot sobre el historial local de notificaciones autorizadas en dispositivos Android.", "image": "/projects/notitrack/compartir.png" },
+  "seo": { "title": "NotiTrack: historial de notificaciones en Android", "description": "NotiTrack es un proyecto experimental de DigitalRoot sobre el historial local de notificaciones autorizadas en dispositivos Android.", "image": "/projects/notitrack/compartir.png" },
   "order": 30,
   "featured": true,
   "visibility": "public"

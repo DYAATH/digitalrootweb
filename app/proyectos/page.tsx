@@ -4,7 +4,7 @@ import { Footer, Intro, RootLine, TextLink } from "@/components/site-layout";
 import { getProjects } from "@/lib/catalog";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata("Proyectos", "Explora los productos, iniciativas educativas y proyectos experimentales de DigitalRoot.", "/proyectos");
+export const metadata = pageMetadata("Proyectos tecnológicos", "Explora los productos, iniciativas educativas y proyectos experimentales de DigitalRoot.", "/proyectos", "/brand/digitalroot/compartir-proyectos.png");
 
 export default async function ProjectsPage() {
   await connection();

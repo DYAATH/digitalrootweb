@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import { Header } from "@/components/header";
 import { ExperienceMotion } from "@/components/motion";
 import { site } from "@/content/site";
-import { pageMetadata, productionOrigin, serializeStructuredData } from "@/lib/seo";
+import { productionOrigin, serializeStructuredData } from "@/lib/seo";
 import "./globals.css";
 import "./experience.css";
 
@@ -16,7 +16,17 @@ const space = localFont({
   variable: "--font-display", display: "swap", weight: "300 700", adjustFontFallback: "Arial",
 });
 
-export const metadata: Metadata = pageMetadata(site.name, site.description, "/");
+const metadataOrigin = productionOrigin();
+const googleVerification = process.env.GOOGLE_SITE_VERIFICATION?.trim();
+
+export const metadata: Metadata = {
+  title: site.name,
+  description: site.description,
+  ...(metadataOrigin ? {
+    metadataBase: new URL(metadataOrigin),
+    ...(googleVerification ? { verification: { google: googleVerification } } : {}),
+  } : { robots: { index: false, follow: false } }),
+};
 
 const themeScript = `(()=>{try{const t=localStorage.getItem("digitalroot-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch{}document.addEventListener("DOMContentLoaded",()=>{const y=new Intl.DateTimeFormat("es-CO",{year:"numeric",timeZone:"America/Bogota"}).format(new Date());document.querySelectorAll("[data-current-year]").forEach(e=>{e.textContent=y;});});})();`;
 
@@ -28,10 +38,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       {
         "@type": "Organization", name: site.name, description: site.description,
         ...(origin ? { "@id": origin + "/#organizacion", url: origin, logo: origin + "/brand/digitalroot/isotipo-negro.svg" } : {}),
-        founder: { "@type": "Person", name: site.founder },
+        founder: origin ? { "@id": origin + "/nosotros#fundador" } : { "@type": "Person", name: site.founder },
         address: { "@type": "PostalAddress", addressLocality: "López de Micay", addressRegion: "Cauca", addressCountry: "CO" },
       },
-      ...(origin ? [{ "@type": "WebSite", name: site.name, url: origin, inLanguage: "es-CO", publisher: { "@id": origin + "/#organizacion" } }] : []),
+      ...(origin ? [
+        { "@type": "Person", "@id": origin + "/nosotros#fundador", name: site.founder, url: origin + "/nosotros#fundador" },
+        { "@type": "WebSite", "@id": origin + "/#sitio", name: site.name, url: origin, inLanguage: "es-CO", publisher: { "@id": origin + "/#organizacion" } },
+      ] : []),
     ],
   };
   return (
